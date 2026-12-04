@@ -13,7 +13,7 @@
     "index_pct_change": 17.97,
     "outperformance_pct": 17.52,
     "tenure_days": 1067,
-    "generated_at": "2026-12-03T13:17:57.130Z"
+    "generated_at": "2026-12-04T19:41:13.327Z"
   },
   "srini-pallia": {
     "status": "ok",
@@ -29,7 +29,7 @@
     "index_pct_change": 13.16,
     "outperformance_pct": -33.74,
     "tenure_days": 969,
-    "generated_at": "2026-12-03T13:17:57.553Z"
+    "generated_at": "2026-12-04T19:41:13.807Z"
   },
   "mohit-joshi": {
     "status": "ok",
@@ -45,7 +45,7 @@
     "index_pct_change": 21.27,
     "outperformance_pct": 22.25,
     "tenure_days": 1079,
-    "generated_at": "2026-12-03T13:17:57.985Z"
+    "generated_at": "2026-12-04T19:41:14.353Z"
   },
   "venu-lambu": {
     "status": "unavailable",
@@ -65,7 +65,7 @@
     "index_pct_change": 5.53,
     "outperformance_pct": -17.59,
     "tenure_days": 762,
-    "generated_at": "2026-12-03T13:17:58.785Z"
+    "generated_at": "2026-12-04T19:41:15.317Z"
   },
   "rajiv-anand": {
     "status": "ok",
@@ -81,7 +81,7 @@
     "index_pct_change": 2.73,
     "outperformance_pct": 17.4,
     "tenure_days": 465,
-    "generated_at": "2026-12-03T13:17:59.185Z"
+    "generated_at": "2026-12-04T19:41:15.742Z"
   },
   "puneet-sharma": {
     "status": "ok",
@@ -97,7 +97,7 @@
     "index_pct_change": 6.62,
     "outperformance_pct": 14.46,
     "tenure_days": 93,
-    "generated_at": "2026-12-03T13:17:59.552Z"
+    "generated_at": "2026-12-04T19:41:16.162Z"
   },
   "shashwat-sharma": {
     "status": "ok",
@@ -113,7 +113,7 @@
     "index_pct_change": -1.9,
     "outperformance_pct": -0.77,
     "tenure_days": 336,
-    "generated_at": "2026-12-03T13:17:59.915Z"
+    "generated_at": "2026-12-04T19:41:16.574Z"
   },
   "sharat-sinha": {
     "status": "ok",
@@ -129,7 +129,7 @@
     "index_pct_change": 10.25,
     "outperformance_pct": 37.4,
     "tenure_days": 913,
-    "generated_at": "2026-12-03T13:18:00.333Z"
+    "generated_at": "2026-12-04T19:41:17.050Z"
   },
   "rakshit-hargave": {
     "status": "ok",
@@ -145,7 +145,7 @@
     "index_pct_change": -1.46,
     "outperformance_pct": -18.46,
     "tenure_days": 353,
-    "generated_at": "2026-12-03T13:18:00.731Z"
+    "generated_at": "2026-12-04T19:41:17.517Z"
   },
   "vivek-anand": {
     "status": "ok",
@@ -161,7 +161,7 @@
     "index_pct_change": 14.82,
     "outperformance_pct": 4.11,
     "tenure_days": 1007,
-    "generated_at": "2026-12-03T13:18:01.139Z"
+    "generated_at": "2026-12-04T19:41:17.973Z"
   },
   "harshavardhan-chitale": {
     "status": "ok",
@@ -177,7 +177,7 @@
     "index_pct_change": -2.29,
     "outperformance_pct": -8.16,
     "tenure_days": 332,
-    "generated_at": "2026-12-03T13:18:01.557Z"
+    "generated_at": "2026-12-04T19:41:18.464Z"
   },
   "mv-narasimham": {
     "status": "ok",
@@ -193,7 +193,7 @@
     "index_pct_change": 2.55,
     "outperformance_pct": -0.56,
     "tenure_days": 854,
-    "generated_at": "2026-12-03T13:18:01.945Z"
+    "generated_at": "2026-12-04T19:41:18.916Z"
   },
   "achin-gupta": {
     "status": "ok",
@@ -209,7 +209,7 @@
     "index_pct_change": 13.09,
     "outperformance_pct": 9.33,
     "tenure_days": 246,
-    "generated_at": "2026-12-03T13:18:02.317Z"
+    "generated_at": "2026-12-04T19:41:19.359Z"
   },
   "kunjal-mehta": {
     "status": "ok",
@@ -225,7 +225,7 @@
     "index_pct_change": 14.19,
     "outperformance_pct": 8.49,
     "tenure_days": 976,
-    "generated_at": "2026-12-03T13:18:02.753Z"
+    "generated_at": "2026-12-04T19:41:19.800Z"
   },
   "p-ramakrishnan": {
     "status": "ok",
@@ -241,7 +241,7 @@
     "index_pct_change": 6.84,
     "outperformance_pct": -5.93,
     "tenure_days": 155,
-    "generated_at": "2026-12-03T13:18:03.130Z"
+    "generated_at": "2026-12-04T19:41:20.242Z"
   },
   "william-walsh": {
     "status": "ok",
@@ -257,7 +257,7 @@
     "index_pct_change": 3.53,
     "outperformance_pct": -1.7,
     "tenure_days": 122,
-    "generated_at": "2026-12-03T13:18:03.490Z"
+    "generated_at": "2026-12-04T19:41:20.647Z"
   },
   "kvs-manian": {
     "status": "ok",
@@ -273,7 +273,7 @@
     "index_pct_change": -1.12,
     "outperformance_pct": 87.1,
     "tenure_days": 801,
-    "generated_at": "2026-12-03T13:18:03.877Z"
+    "generated_at": "2026-12-04T19:41:21.101Z"
   },
   "rama-mohan-rao-amara": {
     "status": "ok",
@@ -289,7 +289,7 @@
     "index_pct_change": 5.99,
     "outperformance_pct": 27.16,
     "tenure_days": 715,
-    "generated_at": "2026-12-03T13:18:04.269Z"
+    "generated_at": "2026-12-04T19:41:21.584Z"
   },
   "amit-jhingran": {
     "status": "ok",
@@ -305,23 +305,23 @@
     "index_pct_change": 31.34,
     "outperformance_pct": 11.12,
     "tenure_days": 1157,
-    "generated_at": "2026-12-03T13:18:04.644Z"
+    "generated_at": "2026-12-04T19:41:22.093Z"
   },
   "anup-bagchi": {
     "status": "ok",
     "ticker": "ICICIPRULI",
     "company_name": "ICICI Prudential Life Insurance",
     "start_date": "2026-07-17",
-    "end_date": "2026-12-02",
+    "end_date": "2026-12-03",
     "start_price": 497.15,
-    "end_price": 488.9,
-    "stock_pct_change": -1.66,
+    "end_price": 478.5,
+    "stock_pct_change": -3.75,
     "index_start": 18755.45,
     "index_end": 25648.5,
     "index_pct_change": 36.75,
-    "outperformance_pct": -38.41,
-    "tenure_days": 138,
-    "generated_at": "2026-12-03T13:18:05.039Z"
+    "outperformance_pct": -40.5,
+    "tenure_days": 139,
+    "generated_at": "2026-12-04T19:41:22.537Z"
   },
   "ramandeep-singh-sahni": {
     "status": "ok",
@@ -337,7 +337,7 @@
     "index_pct_change": 9.23,
     "outperformance_pct": -5.58,
     "tenure_days": 670,
-    "generated_at": "2026-12-03T13:18:05.452Z"
+    "generated_at": "2026-12-04T19:41:22.957Z"
   },
   "ravindra-kumar-kundu": {
     "status": "ok",
@@ -353,7 +353,7 @@
     "index_pct_change": 3.44,
     "outperformance_pct": 16.62,
     "tenure_days": 787,
-    "generated_at": "2026-12-03T13:18:05.859Z"
+    "generated_at": "2026-12-04T19:41:23.407Z"
   },
   "anup-kumar-saha": {
     "status": "ok",
@@ -369,7 +369,7 @@
     "index_pct_change": 10.72,
     "outperformance_pct": 14.72,
     "tenure_days": 611,
-    "generated_at": "2026-12-03T13:18:06.242Z"
+    "generated_at": "2026-12-04T19:41:23.860Z"
   },
   "manoj-bhat": {
     "status": "ok",
@@ -385,7 +385,7 @@
     "index_pct_change": 9.93,
     "outperformance_pct": 18.64,
     "tenure_days": 610,
-    "generated_at": "2026-12-03T13:18:06.627Z"
+    "generated_at": "2026-12-04T19:41:24.310Z"
   },
   "arnab-roy": {
     "status": "ok",
@@ -401,7 +401,7 @@
     "index_pct_change": 17.97,
     "outperformance_pct": 14.19,
     "tenure_days": 1067,
-    "generated_at": "2026-12-03T13:18:07.060Z"
+    "generated_at": "2026-12-04T19:41:24.785Z"
   },
   "km-balaji": {
     "status": "ok",
@@ -417,7 +417,7 @@
     "index_pct_change": 10.25,
     "outperformance_pct": 16.88,
     "tenure_days": 913,
-    "generated_at": "2026-12-03T13:18:07.467Z"
+    "generated_at": "2026-12-04T19:41:25.255Z"
   },
   "kedar-dixit": {
     "status": "ok",
@@ -433,7 +433,7 @@
     "index_pct_change": 32.74,
     "outperformance_pct": 84.96,
     "tenure_days": 1249,
-    "generated_at": "2026-12-03T13:18:07.930Z"
+    "generated_at": "2026-12-04T19:41:25.709Z"
   },
   "sudarshan-venu": {
     "status": "ok",
@@ -449,7 +449,7 @@
     "index_pct_change": 2.73,
     "outperformance_pct": 30.92,
     "tenure_days": 465,
-    "generated_at": "2026-12-03T13:18:08.348Z"
+    "generated_at": "2026-12-04T19:41:26.126Z"
   },
   "bharat-goenka": {
     "status": "ok",
@@ -465,7 +465,7 @@
     "index_pct_change": 10.72,
     "outperformance_pct": 27.02,
     "tenure_days": 611,
-    "generated_at": "2026-12-03T13:18:08.729Z"
+    "generated_at": "2026-12-04T19:41:26.635Z"
   },
   "swayam-saurabh": {
     "status": "ok",
@@ -481,7 +481,7 @@
     "index_pct_change": 2.55,
     "outperformance_pct": 38.51,
     "tenure_days": 854,
-    "generated_at": "2026-12-03T13:18:09.106Z"
+    "generated_at": "2026-12-04T19:41:27.081Z"
   },
   "gautam-malhotra": {
     "status": "ok",
@@ -497,7 +497,7 @@
     "index_pct_change": -1.11,
     "outperformance_pct": 5.81,
     "tenure_days": 401,
-    "generated_at": "2026-12-03T13:18:09.528Z"
+    "generated_at": "2026-12-04T19:41:27.519Z"
   },
   "ajay-goel": {
     "status": "ok",
@@ -513,7 +513,7 @@
     "index_pct_change": 34,
     "outperformance_pct": -23.46,
     "tenure_days": 1130,
-    "generated_at": "2026-12-03T13:18:09.943Z"
+    "generated_at": "2026-12-04T19:41:27.993Z"
   },
   "amitava-mukherjee": {
     "status": "ok",
@@ -529,7 +529,7 @@
     "index_pct_change": 13.77,
     "outperformance_pct": -12.51,
     "tenure_days": 637,
-    "generated_at": "2026-12-03T13:18:10.334Z"
+    "generated_at": "2026-12-04T19:41:28.450Z"
   },
   "anurag-kapil": {
     "status": "ok",
@@ -545,7 +545,7 @@
     "index_pct_change": 13.09,
     "outperformance_pct": -26.43,
     "tenure_days": 246,
-    "generated_at": "2026-12-03T13:18:10.731Z"
+    "generated_at": "2026-12-04T19:41:28.867Z"
   },
   "saurabh-mashruwala": {
     "status": "ok",
@@ -561,7 +561,7 @@
     "index_pct_change": 44.85,
     "outperformance_pct": 80.73,
     "tenure_days": 1326,
-    "generated_at": "2026-12-03T13:18:11.125Z"
+    "generated_at": "2026-12-04T19:41:29.320Z"
   },
   "anupam-agarwal": {
     "status": "ok",
@@ -577,7 +577,7 @@
     "index_pct_change": 4.51,
     "outperformance_pct": -10.34,
     "tenure_days": 548,
-    "generated_at": "2026-12-03T13:18:11.516Z"
+    "generated_at": "2026-12-04T19:41:29.743Z"
   },
   "rk-tyagi": {
     "status": "ok",
@@ -593,7 +593,7 @@
     "index_pct_change": 17.97,
     "outperformance_pct": -6.74,
     "tenure_days": 1067,
-    "generated_at": "2026-12-03T13:18:11.895Z"
+    "generated_at": "2026-12-04T19:41:30.222Z"
   },
   "v-srikanth": {
     "status": "ok",
@@ -609,7 +609,7 @@
     "index_pct_change": 38.73,
     "outperformance_pct": -21.23,
     "tenure_days": 1281,
-    "generated_at": "2026-12-03T13:18:12.275Z"
+    "generated_at": "2026-12-04T19:41:30.686Z"
   },
   "suresh-vasant-patil": {
     "status": "ok",
@@ -625,7 +625,7 @@
     "index_pct_change": 8.03,
     "outperformance_pct": -27.11,
     "tenure_days": 701,
-    "generated_at": "2026-12-03T13:18:12.653Z"
+    "generated_at": "2026-12-04T19:41:31.126Z"
   },
   "jayant-dua": {
     "status": "ok",
@@ -641,7 +641,7 @@
     "index_pct_change": 13.09,
     "outperformance_pct": 0.99,
     "tenure_days": 246,
-    "generated_at": "2026-12-03T13:18:13.012Z"
+    "generated_at": "2026-12-04T19:41:31.620Z"
   },
   "aravind-viswanathan": {
     "status": "ok",
@@ -657,7 +657,7 @@
     "index_pct_change": 4.51,
     "outperformance_pct": -22.75,
     "tenure_days": 839,
-    "generated_at": "2026-12-03T13:18:13.404Z"
+    "generated_at": "2026-12-04T19:41:32.143Z"
   },
   "shiv-walia": {
     "status": "ok",
@@ -673,7 +673,7 @@
     "index_pct_change": 3.2,
     "outperformance_pct": -24.71,
     "tenure_days": 818,
-    "generated_at": "2026-12-03T13:18:13.872Z"
+    "generated_at": "2026-12-04T19:41:32.611Z"
   },
   "saurabh-goel": {
     "status": "ok",
@@ -689,7 +689,7 @@
     "index_pct_change": 18.14,
     "outperformance_pct": 51.78,
     "tenure_days": 1063,
-    "generated_at": "2026-12-03T13:18:14.254Z"
+    "generated_at": "2026-12-04T19:41:33.070Z"
   },
   "jayesh-sanghrajka": {
     "status": "ok",
@@ -705,7 +705,7 @@
     "index_pct_change": 14.19,
     "outperformance_pct": -37.17,
     "tenure_days": 976,
-    "generated_at": "2026-12-03T13:18:14.626Z"
+    "generated_at": "2026-12-04T19:41:33.552Z"
   },
   "jaideep-dhok": {
     "status": "ok",
@@ -721,7 +721,7 @@
     "index_pct_change": 4.74,
     "outperformance_pct": 12.75,
     "tenure_days": 478,
-    "generated_at": "2026-12-03T13:18:14.992Z"
+    "generated_at": "2026-12-04T19:41:33.965Z"
   },
   "priya-nair": {
     "status": "ok",
@@ -737,7 +737,7 @@
     "index_pct_change": 4.41,
     "outperformance_pct": -19.54,
     "tenure_days": 489,
-    "generated_at": "2026-12-03T13:18:15.412Z"
+    "generated_at": "2026-12-04T19:41:34.390Z"
   },
   "manish-tiwary": {
     "status": "ok",
@@ -753,7 +753,7 @@
     "index_pct_change": 9.23,
     "outperformance_pct": 1.64,
     "tenure_days": 670,
-    "generated_at": "2026-12-03T13:18:15.836Z"
+    "generated_at": "2026-12-04T19:41:35.055Z"
   },
   "pawan-agrawal": {
     "status": "ok",
@@ -769,7 +769,7 @@
     "index_pct_change": 10.72,
     "outperformance_pct": 34.34,
     "tenure_days": 611,
-    "generated_at": "2026-12-03T13:18:16.214Z"
+    "generated_at": "2026-12-04T19:41:35.471Z"
   },
   "herjit-bhalla": {
     "status": "ok",
@@ -785,7 +785,7 @@
     "index_pct_change": 5.85,
     "outperformance_pct": -12.02,
     "tenure_days": 232,
-    "generated_at": "2026-12-03T13:18:16.636Z"
+    "generated_at": "2026-12-04T19:41:35.892Z"
   },
   "mohit-malhotra": {
     "status": "ok",
@@ -801,7 +801,7 @@
     "index_pct_change": -0.3,
     "outperformance_pct": -21.04,
     "tenure_days": 289,
-    "generated_at": "2026-12-03T13:18:17.008Z"
+    "generated_at": "2026-12-04T19:41:36.324Z"
   },
   "p-venkatesalu": {
     "status": "ok",
@@ -817,7 +817,7 @@
     "index_pct_change": -0.58,
     "outperformance_pct": -54.17,
     "tenure_days": 793,
-    "generated_at": "2026-12-03T13:18:17.379Z"
+    "generated_at": "2026-12-04T19:41:36.778Z"
   },
   "karthik-yathindra": {
     "status": "ok",
@@ -833,7 +833,7 @@
     "index_pct_change": 10.72,
     "outperformance_pct": -35.01,
     "tenure_days": 611,
-    "generated_at": "2026-12-03T13:18:17.752Z"
+    "generated_at": "2026-12-04T19:41:37.196Z"
   },
   "gaurav-sharma": {
     "status": "ok",
@@ -849,7 +849,7 @@
     "index_pct_change": 2.55,
     "outperformance_pct": 9.21,
     "tenure_days": 854,
-    "generated_at": "2026-12-03T13:18:18.160Z"
+    "generated_at": "2026-12-04T19:41:37.641Z"
   },
   "himanshu-agarwal": {
     "status": "ok",
@@ -865,7 +865,7 @@
     "index_pct_change": 10.22,
     "outperformance_pct": -16.61,
     "tenure_days": 77,
-    "generated_at": "2026-12-03T13:18:18.524Z"
+    "generated_at": "2026-12-04T19:41:38.075Z"
   },
   "p-ganesh": {
     "status": "ok",
@@ -881,7 +881,7 @@
     "index_pct_change": 43.66,
     "outperformance_pct": 113.84,
     "tenure_days": 1399,
-    "generated_at": "2026-12-03T13:18:18.896Z"
+    "generated_at": "2026-12-04T19:41:38.518Z"
   },
   "vivek-pabari": {
     "status": "ok",
@@ -897,7 +897,7 @@
     "index_pct_change": -1.9,
     "outperformance_pct": 16.91,
     "tenure_days": 336,
-    "generated_at": "2026-12-03T13:18:19.276Z"
+    "generated_at": "2026-12-04T19:41:38.929Z"
   },
   "badal-bagri": {
     "status": "ok",
@@ -913,7 +913,7 @@
     "index_pct_change": 3.93,
     "outperformance_pct": -10.45,
     "tenure_days": 727,
-    "generated_at": "2026-12-03T13:18:19.706Z"
+    "generated_at": "2026-12-04T19:41:39.384Z"
   },
   "sandeep-navlakhe": {
     "status": "ok",
@@ -929,7 +929,7 @@
     "index_pct_change": 4.41,
     "outperformance_pct": -13.93,
     "tenure_days": 489,
-    "generated_at": "2026-12-03T13:18:20.112Z"
+    "generated_at": "2026-12-04T19:41:39.795Z"
   },
   "kailash-b-gupta": {
     "status": "ok",
@@ -945,7 +945,7 @@
     "index_pct_change": 14.17,
     "outperformance_pct": 33.19,
     "tenure_days": 930,
-    "generated_at": "2026-12-03T13:18:20.519Z"
+    "generated_at": "2026-12-04T19:41:40.262Z"
   },
   "sudhanshu-vats": {
     "status": "ok",
@@ -961,7 +961,7 @@
     "index_pct_change": 12.35,
     "outperformance_pct": -4.71,
     "tenure_days": 601,
-    "generated_at": "2026-12-03T13:18:20.917Z"
+    "generated_at": "2026-12-04T19:41:40.722Z"
   },
   "kavinder-singh": {
     "status": "ok",
@@ -977,7 +977,7 @@
     "index_pct_change": 13.25,
     "outperformance_pct": -6.88,
     "tenure_days": 945,
-    "generated_at": "2026-12-03T13:18:21.307Z"
+    "generated_at": "2026-12-04T19:41:41.174Z"
   },
   "samir-kashyap": {
     "status": "ok",
@@ -993,7 +993,7 @@
     "index_pct_change": 1.88,
     "outperformance_pct": -3.83,
     "tenure_days": 310,
-    "generated_at": "2026-12-03T13:18:21.689Z"
+    "generated_at": "2026-12-04T19:41:41.591Z"
   },
   "shreehas-tambe": {
     "status": "ok",
@@ -1009,7 +1009,7 @@
     "index_pct_change": 13.09,
     "outperformance_pct": -9.37,
     "tenure_days": 246,
-    "generated_at": "2026-12-03T13:18:22.113Z"
+    "generated_at": "2026-12-04T19:41:42.007Z"
   },
   "kedar-upadhye": {
     "status": "ok",
@@ -1025,7 +1025,7 @@
     "index_pct_change": 34.43,
     "outperformance_pct": 38.03,
     "tenure_days": 1129,
-    "generated_at": "2026-12-03T13:18:22.587Z"
+    "generated_at": "2026-12-04T19:41:42.506Z"
   },
   "kirti-ganorkar": {
     "status": "ok",
@@ -1041,7 +1041,7 @@
     "index_pct_change": 4.16,
     "outperformance_pct": 17.41,
     "tenure_days": 458,
-    "generated_at": "2026-12-03T13:18:23.137Z"
+    "generated_at": "2026-12-04T19:41:42.934Z"
   },
   "aalok-shanghvi": {
     "status": "ok",
@@ -1057,7 +1057,7 @@
     "index_pct_change": 9.23,
     "outperformance_pct": -0.14,
     "tenure_days": 670,
-    "generated_at": "2026-12-03T13:18:23.526Z"
+    "generated_at": "2026-12-04T19:41:43.392Z"
   },
   "tushar-shroff": {
     "status": "ok",
@@ -1073,7 +1073,7 @@
     "index_pct_change": 4.16,
     "outperformance_pct": 17.51,
     "tenure_days": 458,
-    "generated_at": "2026-12-03T13:18:23.896Z"
+    "generated_at": "2026-12-04T19:41:43.820Z"
   },
   "aman-mehta": {
     "status": "ok",
@@ -1089,7 +1089,7 @@
     "index_pct_change": 4.41,
     "outperformance_pct": 33.35,
     "tenure_days": 489,
-    "generated_at": "2026-12-03T13:18:24.283Z"
+    "generated_at": "2026-12-04T19:41:44.236Z"
   },
   "muthukumar-narayanaswamy": {
     "status": "ok",
@@ -1105,7 +1105,7 @@
     "index_pct_change": 2.36,
     "outperformance_pct": -62.92,
     "tenure_days": 435,
-    "generated_at": "2026-12-03T13:18:24.647Z"
+    "generated_at": "2026-12-04T19:41:44.663Z"
   },
   "hari-haran-chalat": {
     "status": "ok",
@@ -1121,7 +1121,7 @@
     "index_pct_change": 2.23,
     "outperformance_pct": 45.13,
     "tenure_days": 304,
-    "generated_at": "2026-12-03T13:18:25.044Z"
+    "generated_at": "2026-12-04T19:41:45.085Z"
   },
   "rajsekhar-datta-roy": {
     "status": "ok",
@@ -1137,7 +1137,7 @@
     "index_pct_change": 7.7,
     "outperformance_pct": -33.43,
     "tenure_days": 206,
-    "generated_at": "2026-12-03T13:18:25.461Z"
+    "generated_at": "2026-12-04T19:41:45.499Z"
   },
   "anand-balakrishnan": {
     "status": "ok",
@@ -1153,7 +1153,7 @@
     "index_pct_change": 3.05,
     "outperformance_pct": -52.3,
     "tenure_days": 539,
-    "generated_at": "2026-12-03T13:18:25.868Z"
+    "generated_at": "2026-12-04T19:41:45.912Z"
   },
   "umang-nahata": {
     "status": "ok",
@@ -1169,7 +1169,7 @@
     "index_pct_change": 10.02,
     "outperformance_pct": -56.9,
     "tenure_days": 686,
-    "generated_at": "2026-12-03T13:18:26.247Z"
+    "generated_at": "2026-12-04T19:41:46.402Z"
   },
   "raghavendra-srinivas-bhat": {
     "status": "ok",
@@ -1185,7 +1185,7 @@
     "index_pct_change": -1.4,
     "outperformance_pct": 80.43,
     "tenure_days": 381,
-    "generated_at": "2026-12-03T13:18:26.637Z"
+    "generated_at": "2026-12-04T19:41:46.877Z"
   },
   "praveen-achuthan-kutty": {
     "status": "ok",
@@ -1201,7 +1201,7 @@
     "index_pct_change": 13.27,
     "outperformance_pct": 32.21,
     "tenure_days": 948,
-    "generated_at": "2026-12-03T13:18:27.051Z"
+    "generated_at": "2026-12-04T19:41:47.402Z"
   },
   "r-vijay-anandh": {
     "status": "ok",
@@ -1217,7 +1217,7 @@
     "index_pct_change": 6.34,
     "outperformance_pct": 4.21,
     "tenure_days": 213,
-    "generated_at": "2026-12-03T13:18:27.449Z"
+    "generated_at": "2026-12-04T19:41:47.821Z"
   },
   "pr-seshadri": {
     "status": "ok",
@@ -1233,7 +1233,7 @@
     "index_pct_change": 31.34,
     "outperformance_pct": 69.99,
     "tenure_days": 1157,
-    "generated_at": "2026-12-03T13:18:27.832Z"
+    "generated_at": "2026-12-04T19:41:48.293Z"
   },
   "atul-jain": {
     "status": "ok",
@@ -1249,7 +1249,7 @@
     "index_pct_change": 1.9,
     "outperformance_pct": -48.14,
     "tenure_days": 436,
-    "generated_at": "2026-12-03T13:18:28.192Z"
+    "generated_at": "2026-12-04T19:41:48.716Z"
   },
   "gyanendra-shukla": {
     "status": "ok",
@@ -1265,7 +1265,7 @@
     "index_pct_change": 14.19,
     "outperformance_pct": -42.43,
     "tenure_days": 976,
-    "generated_at": "2026-12-03T13:18:28.585Z"
+    "generated_at": "2026-12-04T19:41:49.180Z"
   },
   "himanshu-jindal": {
     "status": "ok",
@@ -1281,7 +1281,7 @@
     "index_pct_change": 3.77,
     "outperformance_pct": -44.31,
     "tenure_days": 549,
-    "generated_at": "2026-12-03T13:18:28.941Z"
+    "generated_at": "2026-12-04T19:41:49.595Z"
   },
   "sameer-patel": {
     "status": "ok",
@@ -1297,7 +1297,7 @@
     "index_pct_change": 9.7,
     "outperformance_pct": 29.57,
     "tenure_days": 661,
-    "generated_at": "2026-12-03T13:18:29.362Z"
+    "generated_at": "2026-12-04T19:41:50.104Z"
   },
   "abrarali-dalal": {
     "status": "ok",
@@ -1313,6 +1313,6 @@
     "index_pct_change": 1.65,
     "outperformance_pct": 9.24,
     "tenure_days": 317,
-    "generated_at": "2026-12-03T13:18:29.714Z"
+    "generated_at": "2026-12-04T19:41:50.512Z"
   }
 }
